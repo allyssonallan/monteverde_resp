@@ -1,0 +1,118 @@
+==============================================================================
+1. SECTION S7 COEVALNESS TEST
+==============================================================================
+SHCal20 at 14381 cal BP: 12434 +/- 31 14C BP
+Mean SHCal20 slope over 14081-14681 cal BP: 0.45 14C yr / cal yr
+
+Observed range, n=16: 1775 14C yr
+  Published procedure : mean null range 377, 95th pct 731, P = 0.000075
+  Forward 14C null    : mean null range 739, 95th pct 1212, P = 0.00144
+  Ratio of P-values (forward / published): 19x
+
+Leave-one-out (forward null simulated with n = 15 and the remaining SDs):
+     dropped  obs_range  P_forward
+     TX-5375  1775.0000     0.0000
+     OXA-105  1775.0000     0.0012
+  BETA-59082  1775.0000     0.0012
+     TX-3760  1775.0000     0.0014
+    UCR-4015  1775.0000     0.0014
+     OXA-381  1775.0000     0.0014
+ Beta-238355  1775.0000     0.0015
+     TX-4437  1775.0000     0.0015
+   BETA-6755  1775.0000     0.0015
+    UCR-4014  1775.0000     0.0015
+     TX-5376  1775.0000     0.0015
+UCIAMS-10738  1775.0000     0.0015
+ Beta-239650  1775.0000     0.0016
+  BETA-68996  1775.0000     0.0016
+     TX-5374  1645.0000     0.0038
+     TX-3208   990.0000     0.1279
+
+Without TX-3208: observed 990 yr; P_forward = 0.1290; P_published-procedure = 0.0099
+TX-3208 share of the published range: 44% (785 of 1775 yr)
+
+Ward & Wilson (1978) chi-square tests in 14C space (curve error ignored):
+  All 16                                                     n=16  mean= 12371+/- 20  T= 87.46 df=15  P=2.94e-12
+  All except TX-3208                                         n=15  mean= 12363+/- 20  T= 64.50 df=14  P=1.88e-08
+  AMS only (sd <= 60)                                        n= 5  mean= 12395+/- 22  T= 14.14 df= 4  P=6.85e-03
+  Marine algae (Beta-238355, Beta-239650, D-AMS 044324)      n= 3  mean= 12285+/- 27  T=  0.99 df= 2  P=6.08e-01
+  Gomphothere bone (UCIAMS-10738, UCR-4015, UCR-4014)        n= 3  mean= 12465+/- 29  T=  0.73 df= 2  P=6.94e-01
+  Note: D-AMS 044324 (12,251 +/- 44; charred Porphyra) is from Dillehay et al. 2026, PaleoAmerica; it is not in Table S7.
+
+==============================================================================
+2. LUMINESCENCE (Tables 2, S4, S6)
+==============================================================================
+Error-propagation check (relative errors, %):
+       lab  depth_S6  depth_S4   n  OD  De_rel  DR_rel  min_age_rel  Af_rel  Ac_rel   Af  Af_check
+VLL-0671-L       205       205 131  61    4.58    6.05         7.58    7.69    7.73 16.9     16.87
+VLL-0672-L       345       345 110  66    4.56    5.71         7.31    7.14    7.26 16.8     16.80
+VLL-0673-L        50        50  47  31    2.76    7.22         7.73   10.00    7.14  2.0      2.01
+VLL-0674-L        65        65 195  60    4.43    6.54         7.90    8.06    7.73 12.4     12.43
+VLL-0675-L        65        65  89  88    3.01    5.80         6.54    6.25    6.98  6.4      6.37
+VLL-0676-L       110       220 115  70    5.70   15.35        16.37    8.16    8.39  9.8      9.79
+
+VLL-0676-L: quadrature minimum on faded age = 16.4% -> 9.8 +/- 1.6 ka (reported +/- 0.8); scaled to corrected age 14.3 +/- 2.3 ka (reported +/- 1.2).
+  With DR error 0.13 instead of 0.33 the minimum would be 8.3% (reported 8.2%/8.4%) -> consistent with a transcription error.
+
+Dose-rate reconstruction (A&A 1998 factors, approximate Mejdahl beta attenuation, W = 20%):
+       lab  beta_dry  gamma_dry  ext_W20  implied_int+cos
+VLL-0671-L     0.796      0.535    1.072            1.078
+VLL-0672-L     0.801      0.608    1.136            0.964
+VLL-0673-L     0.492      0.328    0.661            1.139
+VLL-0674-L     0.814      0.504    1.062            1.078
+VLL-0675-L     0.801      0.536    1.077            1.163
+VLL-0676-L     0.867      0.537    1.131            1.019
+  Implied internal+cosmic should be roughly constant (~0.6-1.0 Gy/ka) if the reconstruction is sound.
+
+Water-content sensitivity of VLL-0675-L (fading-corrected age scaled by dose-rate ratio):
+  W =   10%  DR = 2.36 Gy/ka  age = 8.18 ka  (-4.9%)
+  W =   15%  DR = 2.29 Gy/ka  age = 8.39 ka  (-2.4%)
+  W =   20%  DR = 2.24 Gy/ka  age = 8.60 ka  (+0.0%)
+  W =   25%  DR = 2.19 Gy/ka  age = 8.80 ka  (+2.3%)
+  W =   30%  DR = 2.14 Gy/ka  age = 8.98 ka  (+4.4%)
+  W =   35%  DR = 2.10 Gy/ka  age = 9.16 ka  (+6.5%)
+  W =   40%  DR = 2.06 Gy/ka  age = 9.33 ka  (+8.5%)
+  Saturation water content for porosity 0.30, grain density 2.65: W_sat = 16% (dry-weight basis)
+  Saturation water content for porosity 0.35, grain density 2.65: W_sat = 20% (dry-weight basis)
+  Saturation water content for porosity 0.40, grain density 2.65: W_sat = 25% (dry-weight basis)
+  Saturation water content for porosity 0.45, grain density 2.65: W_sat = 31% (dry-weight basis)
+
+MAM-3 standard-error simulation for VLL-0675-L summary statistics
+(n = 89; target arithmetic mean 35.7 Gy, SD 46.2 Gy, CAM OD 88%, MAM-3 ~14.3 Gy)
+  Calibrated mixture: bleached fraction 0.35, tail scale 1.10 -> mean 36.7 Gy, SD 47.7 Gy, CAM OD 86% (averaged over 40 draws)
+  Relative SE, sigma_b fixed at 0.30         : median 10.8%  (5-95%: 5.3-18.0%)
+  Relative SE, sigma_b ~ N(0.30, 0.10) [boot]: median 18.5%  (5-95%: 10.9-25.5%)
+  Fraction of simulated datasets with SE <= 3.0%: fixed 0.00, bootstrapped 0.00
+  CAVEAT: the raw single-grain data are not published; these values depend on the assumed shape of the dose distribution and should be read as indicative only.
+
+==============================================================================
+3. DATA S1 GEOCHEMISTRY
+==============================================================================
+Analyses: 120; flagged by authors' comments: 7; retained: 113
+Columns under 'µg/g' block headers whose unit row reads 'mg/g': 93
+Spots with integration time < 10 s: 28 of 120
+
+Retained analyses failing a conservative glass screen (SiO2 >80 or <45, FeOt >15, Al2O3 >22, or Na2O+K2O <1 wt%): 8 of 113
+ row        Sample   Section  SiO2  Al2O3  FeOt  MgO  CaO  alk   90Zr  Zr_Th  Zr_Nb
+   8    CH-23 - 18 Section 2 86.26   7.45  1.33 0.78 0.89 2.29 132.21  98.64  23.21
+  10    CH-23 - 22 Section 2 56.12  24.66  3.44 0.57 8.07 5.88 155.46  38.16  23.16
+  16    CH-23 - 32 Section 2 39.71  31.63 16.19 9.54 0.11 0.20 288.37  59.39  22.62
+  17    CH-23 - 33 Section 2 42.19  29.32 15.75 9.86 0.13 0.18 214.54  63.86  22.51
+  18    CH-23 - 34 Section 2 49.96  34.64  2.78 1.24 3.69 5.45 291.72  53.41  26.31
+  61     MV1-1 - 7 Section 5 87.09   5.42  2.51 0.76 1.42 1.39 157.09  49.16  22.93
+  72  MV3B-14 - 23 Section 7 20.66  17.90 57.03 0.82 0.29 1.36 307.99  53.92  22.24
+  89 Quarry-6 - 10 Section 1 60.69  22.09  2.59 0.17 4.57 7.98 484.64  49.64  22.70
+
+Within Pearce et al. (2019) 1-sigma windows (Zr/Th 40.6-53.6, Zr/Nb 18.3-27.3):
+  glass-compatible retained analyses: 83 of 105
+  non-glass retained analyses       : 3 of 8
+Zr-Th r = 0.984; Zr-Nb r = 0.971 (retained analyses; collinear arrays through the origin are the expected signature of variable dilution of one HFSE-bearing component)
+Zr range in retained analyses: 132-722 µg/g
+
+Section means of Zr/Th and Zr/Nb (retained, all analyses) for comparison with SM Section S3:
+           Zr_Th  Zr_Nb
+Section                
+Section 1   45.6   23.4
+Section 2   49.3   24.7
+Section 5   48.6   24.1
+Section 7   48.6   23.5

@@ -1,0 +1,9 @@
+# Downloaded inputs are not redistributed; scripts/fetch_data.py recreates them.
+data/raw/*
+!data/raw/.gitkeep
+# Third-party papers and manuscript drafts stay out of the repository.
+*.pdf
+*.docx
+.DS_Store
+__pycache__/
+.venv/
